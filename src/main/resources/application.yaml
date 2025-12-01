@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: real_estate_property
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/
+      database: real_estate_property
+
+server:
+  port: 8080
+
+
